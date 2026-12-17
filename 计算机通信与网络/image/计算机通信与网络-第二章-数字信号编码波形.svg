@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="730" viewBox="0 0 1140 730" role="img" aria-labelledby="title desc"><title id="title">数字信号编码波形</title><desc id="desc">数据 10101101；初始高电平。包含同步时钟、NRZ-L、单极性 RZ、曼彻斯特和差分曼彻斯特波形。</desc><rect width="100%" height="100%" fill="white"/>
+<text x="28" y="39" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="25" fill="#172033" text-anchor="start" font-weight="bold">数字信号编码波形：1 0 1 0 1 1 0 1</text>
+<text x="28" y="69" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#475569" text-anchor="start" font-weight="normal">初始高电平；曼彻斯特：1 = H→L，0 = L→H；差分：0 起点跳变，1 起点不跳变</text>
+<path d="M270 117 V669" stroke="#cbd5e1" stroke-width="1.2"/>
+<path d="M322.0 117 V669" stroke="#e2e8f0" stroke-dasharray="4 5"/>
+<text x="322.0" y="106" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="24" fill="#172033" text-anchor="middle" font-weight="bold">1</text>
+<path d="M374 117 V669" stroke="#cbd5e1" stroke-width="1.2"/>
+<path d="M426.0 117 V669" stroke="#e2e8f0" stroke-dasharray="4 5"/>
+<text x="426.0" y="106" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="24" fill="#172033" text-anchor="middle" font-weight="bold">0</text>
+<path d="M478 117 V669" stroke="#cbd5e1" stroke-width="1.2"/>
+<path d="M530.0 117 V669" stroke="#e2e8f0" stroke-dasharray="4 5"/>
+<text x="530.0" y="106" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="24" fill="#172033" text-anchor="middle" font-weight="bold">1</text>
+<path d="M582 117 V669" stroke="#cbd5e1" stroke-width="1.2"/>
+<path d="M634.0 117 V669" stroke="#e2e8f0" stroke-dasharray="4 5"/>
+<text x="634.0" y="106" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="24" fill="#172033" text-anchor="middle" font-weight="bold">0</text>
+<path d="M686 117 V669" stroke="#cbd5e1" stroke-width="1.2"/>
+<path d="M738.0 117 V669" stroke="#e2e8f0" stroke-dasharray="4 5"/>
+<text x="738.0" y="106" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="24" fill="#172033" text-anchor="middle" font-weight="bold">1</text>
+<path d="M790 117 V669" stroke="#cbd5e1" stroke-width="1.2"/>
+<path d="M842.0 117 V669" stroke="#e2e8f0" stroke-dasharray="4 5"/>
+<text x="842.0" y="106" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="24" fill="#172033" text-anchor="middle" font-weight="bold">1</text>
+<path d="M894 117 V669" stroke="#cbd5e1" stroke-width="1.2"/>
+<path d="M946.0 117 V669" stroke="#e2e8f0" stroke-dasharray="4 5"/>
+<text x="946.0" y="106" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="24" fill="#172033" text-anchor="middle" font-weight="bold">0</text>
+<path d="M998 117 V669" stroke="#cbd5e1" stroke-width="1.2"/>
+<path d="M1050.0 117 V669" stroke="#e2e8f0" stroke-dasharray="4 5"/>
+<text x="1050.0" y="106" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="24" fill="#172033" text-anchor="middle" font-weight="bold">1</text>
+<path d="M1102 117 V669" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="28" y="170" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#172033" text-anchor="start" font-weight="bold">同步时钟</text>
+<text x="231" y="150" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#64748b" text-anchor="start" font-weight="normal">H</text>
+<text x="231" y="193" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#64748b" text-anchor="start" font-weight="normal">L</text>
+<path d="M250 145 H270 V145 H322.0 V188 H374.0 V145 H426.0 V188 H478.0 V145 H530.0 V188 H582.0 V145 H634.0 V188 H686.0 V145 H738.0 V188 H790.0 V145 H842.0 V188 H894.0 V145 H946.0 V188 H998.0 V145 H1050.0 V188 H1102.0" fill="none" stroke="#64748b" stroke-width="3" stroke-linejoin="miter"/>
+<text x="28" y="277" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#172033" text-anchor="start" font-weight="bold">不归零制 NRZ-L</text>
+<text x="231" y="257" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#64748b" text-anchor="start" font-weight="normal">H</text>
+<text x="231" y="300" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#64748b" text-anchor="start" font-weight="normal">L</text>
+<path d="M250 252 H270 V252 H322.0 V252 H374.0 V295 H426.0 V295 H478.0 V252 H530.0 V252 H582.0 V295 H634.0 V295 H686.0 V252 H738.0 V252 H790.0 V252 H842.0 V252 H894.0 V295 H946.0 V295 H998.0 V252 H1050.0 V252 H1102.0" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="miter"/>
+<text x="28" y="384" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#172033" text-anchor="start" font-weight="bold">单极性归零制 RZ</text>
+<text x="231" y="364" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#64748b" text-anchor="start" font-weight="normal">H</text>
+<text x="231" y="407" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#64748b" text-anchor="start" font-weight="normal">L</text>
+<path d="M250 359 H270 V359 H322.0 V402 H374.0 V402 H426.0 V402 H478.0 V359 H530.0 V402 H582.0 V402 H634.0 V402 H686.0 V359 H738.0 V402 H790.0 V359 H842.0 V402 H894.0 V402 H946.0 V402 H998.0 V359 H1050.0 V402 H1102.0" fill="none" stroke="#0891b2" stroke-width="3" stroke-linejoin="miter"/>
+<text x="28" y="491" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#172033" text-anchor="start" font-weight="bold">曼彻斯特编码</text>
+<text x="231" y="471" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#64748b" text-anchor="start" font-weight="normal">H</text>
+<text x="231" y="514" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#64748b" text-anchor="start" font-weight="normal">L</text>
+<path d="M250 466 H270 V466 H322.0 V509 H374.0 V509 H426.0 V466 H478.0 V466 H530.0 V509 H582.0 V509 H634.0 V466 H686.0 V466 H738.0 V509 H790.0 V466 H842.0 V509 H894.0 V509 H946.0 V466 H998.0 V466 H1050.0 V509 H1102.0" fill="none" stroke="#9333ea" stroke-width="3" stroke-linejoin="miter"/>
+<text x="28" y="598" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#172033" text-anchor="start" font-weight="bold">差分曼彻斯特编码</text>
+<text x="231" y="578" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#64748b" text-anchor="start" font-weight="normal">H</text>
+<text x="231" y="621" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#64748b" text-anchor="start" font-weight="normal">L</text>
+<path d="M250 573 H270 V573 H322.0 V616 H374.0 V573 H426.0 V616 H478.0 V616 H530.0 V573 H582.0 V616 H634.0 V573 H686.0 V573 H738.0 V616 H790.0 V616 H842.0 V573 H894.0 V616 H946.0 V573 H998.0 V573 H1050.0 V616 H1102.0" fill="none" stroke="#dc2626" stroke-width="3" stroke-linejoin="miter"/>
+<text x="270" y="704" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#475569" text-anchor="start" font-weight="normal">实线：码元边界　　虚线：码元中点　　H：高电平　　L：低／零电平</text></svg>

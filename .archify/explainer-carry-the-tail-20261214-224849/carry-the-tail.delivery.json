@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "58ac6c46-6c5f-41a6-9966-547197dc6d75",
+  "status": "current",
+  "command": "deliver",
+  "type": "explainer",
+  "input": "/private/var/folders/jj/ml7t95xs0wx3lsclb1q45r740000gn/T/archify-explainer-patch-UXCTf6/patched-draft.json",
+  "output": "/Users/heny/Documents/Obsidian Vault/.archify/explainer-carry-the-tail-20261214-224849/carry-the-tail.html",
+  "specification": {
+    "sha256": "32b15034891edbe72b531b195938ce4ce0be0a7dc7d683a7152a0e6bc2aec2e4",
+    "bytes": 12130
+  },
+  "artifact": {
+    "sha256": "12cde9ddbd2c59d5e07b3001758b6b61509be2b3662db92dc9b6b8d84fab9986",
+    "bytes": 1577057
+  },
+  "explainer": {
+    "preparedSha256": "103a607251d40f24465e2a190903bbd3285120379f53461fe97c7afd0f239f5d",
+    "dependencies": [
+      {
+        "kind": "diagram-spec",
+        "id": "handover-seq",
+        "inline": true,
+        "sha256": "092026ec6005b600bdd70b700c8670479901317549f2f8677629aab381357c8d",
+        "bytes": 1620,
+        "retained": true
+      },
+      {
+        "kind": "diagram-spec",
+        "id": "carry-workflow",
+        "inline": true,
+        "sha256": "8ac40582feab642eff8e90db250495b9e4f13482377aef2dd5612592cb5fc591",
+        "bytes": 2617,
+        "retained": true
+      },
+      {
+        "kind": "diagram-spec",
+        "id": "safety-map",
+        "inline": true,
+        "sha256": "52525406c16c78a1497dffedb0dbdff8c0fffb835ffc6e80f784ec66bf23aec2",
+        "bytes": 2211,
+        "retained": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540">
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#dc2626"/>
+    </marker>
+    <style>
+      .title { font: 700 24px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #0f172a; }
+      .label { font: 18px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #334155; }
+      .small { font: 16px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #475569; }
+      .math { font: italic 18px Georgia, "Times New Roman", serif; fill: #0f172a; }
+      .axis { stroke: #334155; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+      .guide { stroke: #94a3b8; stroke-width: 1.5; stroke-dasharray: 7 6; }
+      .curve { stroke: #7c3aed; stroke-width: 4; fill: none; }
+      .ea { stroke: #2563eb; stroke-width: 2.2; fill: none; marker-start: url(#arrow-blue); marker-end: url(#arrow-blue); }
+      .dh { stroke: #dc2626; stroke-width: 2.2; fill: none; marker-start: url(#arrow-red); marker-end: url(#arrow-red); }
+      .state { fill: #7c3aed; }
+      .panel { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; rx: 14; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="540" fill="#ffffff"/>
+
+  <!-- Exothermic panel -->
+  <rect class="panel" x="20" y="20" width="565" height="495"/>
+  <text class="title" x="302" y="58" text-anchor="middle">放热反应：ΔH &lt; 0</text>
+  <path class="axis" d="M75 455 L75 82"/>
+  <path class="axis" d="M75 455 L548 455"/>
+  <text class="label" x="42" y="270" text-anchor="middle" transform="rotate(-90 42 270)">体系能量（焓 H）</text>
+  <text class="label" x="315" y="492" text-anchor="middle">反应过程</text>
+
+  <line class="guide" x1="90" y1="260" x2="535" y2="260"/>
+  <line class="guide" x1="90" y1="382" x2="535" y2="382"/>
+  <line class="guide" x1="215" y1="105" x2="425" y2="105"/>
+  <path class="curve" d="M95 260 C170 260, 205 105, 300 105 C390 105, 420 382, 530 382"/>
+  <circle class="state" cx="95" cy="260" r="5"/>
+  <circle class="state" cx="300" cy="105" r="5"/>
+  <circle class="state" cx="530" cy="382" r="5"/>
+  <text class="label" x="105" y="246">反应物</text>
+  <text class="small" x="300" y="91" text-anchor="middle">过渡态</text>
+  <text class="label" x="470" y="410">生成物</text>
+
+  <line class="ea" x1="225" y1="255" x2="225" y2="110"/>
+  <text class="math" x="185" y="188">Eₐ₁（正）</text>
+  <line class="ea" x1="395" y1="377" x2="395" y2="110"/>
+  <text class="math" x="405" y="245">Eₐ₂（逆）</text>
+  <line class="dh" x1="510" y1="265" x2="510" y2="377"/>
+  <text class="math" x="462" y="327">ΔH</text>
+
+  <!-- Endothermic panel -->
+  <rect class="panel" x="615" y="20" width="565" height="495"/>
+  <text class="title" x="897" y="58" text-anchor="middle">吸热反应：ΔH &gt; 0</text>
+  <path class="axis" d="M670 455 L670 82"/>
+  <path class="axis" d="M670 455 L1143 455"/>
+  <text class="label" x="637" y="270" text-anchor="middle" transform="rotate(-90 637 270)">体系能量（焓 H）</text>
+  <text class="label" x="910" y="492" text-anchor="middle">反应过程</text>
+
+  <line class="guide" x1="685" y1="382" x2="1130" y2="382"/>
+  <line class="guide" x1="685" y1="250" x2="1130" y2="250"/>
+  <line class="guide" x1="810" y1="105" x2="1020" y2="105"/>
+  <path class="curve" d="M690 382 C770 382, 800 105, 895 105 C990 105, 1025 250, 1125 250"/>
+  <circle class="state" cx="690" cy="382" r="5"/>
+  <circle class="state" cx="895" cy="105" r="5"/>
+  <circle class="state" cx="1125" cy="250" r="5"/>
+  <text class="label" x="700" y="410">反应物</text>
+  <text class="small" x="895" y="91" text-anchor="middle">过渡态</text>
+  <text class="label" x="1065" y="236">生成物</text>
+
+  <line class="ea" x1="820" y1="377" x2="820" y2="110"/>
+  <text class="math" x="830" y="245">Eₐ₁（正）</text>
+  <line class="ea" x1="990" y1="245" x2="990" y2="110"/>
+  <text class="math" x="1000" y="183">Eₐ₂（逆）</text>
+  <line class="dh" x1="1105" y1="377" x2="1105" y2="255"/>
+  <text class="math" x="1057" y="321">ΔH</text>
+</svg>

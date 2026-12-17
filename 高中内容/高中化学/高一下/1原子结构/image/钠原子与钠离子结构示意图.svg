@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="title desc">
+  <title id="title">钠原子与钠离子的原子结构示意图</title>
+  <desc id="desc">用分层弧线表示电子层。钠原子核电荷数为正十一，三个电子层依次排布二、八、一；钠离子核电荷数为正十一，两个电子层依次排布二、八。</desc>
+  <rect width="900" height="300" fill="white"/>
+
+  <!-- 原子核 -->
+  <g fill="none" stroke="#111" stroke-width="3">
+    <circle cx="105" cy="135" r="50"/>
+    <circle cx="570" cy="135" r="50"/>
+  </g>
+  <g font-family="Arial, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="28" font-weight="500" fill="#111" text-anchor="middle" dominant-baseline="middle">
+    <text x="105" y="135">+11</text>
+    <text x="570" y="135">+11</text>
+  </g>
+
+  <!-- Na：从内到外三个电子层。弧线在电子数处留出间隔。 -->
+  <g fill="none" stroke="#111" stroke-width="3.5" stroke-linecap="round">
+    <path d="M178 68 C202 73 207 93 207 112"/>
+    <path d="M207 158 C207 177 202 197 178 202"/>
+    <path d="M260 52 C285 61 292 88 292 111"/>
+    <path d="M292 159 C292 182 285 209 260 218"/>
+    <path d="M342 56 C360 72 365 92 365 112"/>
+    <path d="M365 158 C365 178 360 198 342 214"/>
+
+    <!-- Na+：从内到外两个电子层 -->
+    <path d="M643 68 C667 73 672 93 672 112"/>
+    <path d="M672 158 C672 177 667 197 643 202"/>
+    <path d="M725 52 C750 61 757 88 757 111"/>
+    <path d="M757 159 C757 182 750 209 725 218"/>
+  </g>
+
+  <!-- 各电子层的电子数 -->
+  <g font-family="Arial, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="34" font-weight="500" fill="#111" text-anchor="middle" dominant-baseline="middle">
+    <text x="207" y="135">2</text>
+    <text x="292" y="135">8</text>
+    <text x="365" y="135">1</text>
+    <text x="672" y="135">2</text>
+    <text x="757" y="135">8</text>
+  </g>
+
+  <!-- 微粒符号 -->
+  <g font-family="'Times New Roman', 'Noto Serif SC', serif" font-size="38" font-style="italic" fill="#111" text-anchor="middle">
+    <text x="235" y="275">Na</text>
+    <text x="690" y="275">Na<tspan dy="-15" font-size="23">+</tspan></text>
+  </g>
+</svg>

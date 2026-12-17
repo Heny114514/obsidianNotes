@@ -4,13 +4,18 @@
   "title": "Explain functional dependency in databases",
   "titleGenerationStatus": "success",
   "createdAt": 1780902458340,
-  "updatedAt": 1781100355898,
-  "lastResponseAt": 1780922138041,
+  "lastActivityAt": 1780922138041,
   "sessionId": "7654ff9f-846e-452b-83c1-53639f5d7f3c",
   "providerState": {
     "providerSessionId": "7654ff9f-846e-452b-83c1-53639f5d7f3c"
   },
-  "currentNote": "数据库系统/数据库系统.md",
+  "modelRecoverySource": {
+    "sessionId": "7654ff9f-846e-452b-83c1-53639f5d7f3c",
+    "providerState": {
+      "providerSessionId": "7654ff9f-846e-452b-83c1-53639f5d7f3c"
+    }
+  },
+  "linkedContentPath": "数据库系统/数据库系统.md",
   "usage": {
     "model": "haiku",
     "inputTokens": 1207,

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="280" viewBox="0 0 700 280" role="img" aria-labelledby="title desc">
+  <title id="title">镁原子和氯原子的结构示意图</title>
+  <desc id="desc">镁原子核电荷数正十二，电子层排布二八二；氯原子核电荷数正十七，电子层排布二八七。</desc>
+  <rect width="700" height="280" fill="white"/>
+  <g fill="none" stroke="#111" stroke-width="3" stroke-linecap="round">
+    <circle cx="105" cy="120" r="38"/><circle cx="440" cy="120" r="38"/>
+    <!-- Mg，三个电子层的分层弧线 -->
+    <path d="M174 55 C197 61 201 81 201 97"/><path d="M201 143 C201 159 197 179 174 185"/>
+    <path d="M250 40 C274 50 280 75 280 97"/><path d="M280 143 C280 165 274 190 250 201"/>
+    <path d="M326 43 C343 60 348 80 348 97"/><path d="M348 143 C348 160 343 180 326 197"/>
+    <!-- Cl，三个电子层的分层弧线 -->
+    <path d="M509 55 C532 61 536 81 536 97"/><path d="M536 143 C536 159 532 179 509 185"/>
+    <path d="M585 40 C609 50 615 75 615 97"/><path d="M615 143 C615 165 609 190 585 201"/>
+    <path d="M661 43 C678 60 683 80 683 97"/><path d="M683 143 C683 160 678 180 661 197"/>
+  </g>
+  <g font-family="Arial, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="25" fill="#111" text-anchor="middle" dominant-baseline="middle">
+    <text x="105" y="120">+12</text><text x="440" y="120">+17</text>
+    <text x="201" y="120">2</text><text x="280" y="120">8</text><text x="348" y="120">2</text>
+    <text x="536" y="120">2</text><text x="615" y="120">8</text><text x="683" y="120">7</text>
+  </g>
+  <g font-family="'Times New Roman', 'Noto Serif SC', serif" font-size="31" font-style="italic" fill="#111" text-anchor="middle">
+    <text x="225" y="258">Mg</text><text x="560" y="258">Cl</text>
+  </g>
+</svg>

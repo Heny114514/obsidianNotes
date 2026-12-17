@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">氧化还原反应关系网络图</title>
+  <desc id="desc">展示氧化剂、还原剂、还原产物、氧化产物之间的电子转移、化合价变化、半反应和物质性质。</desc>
+  <defs>
+    <style>
+      .main { font-family: "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #172033; }
+      .title { font-size: 28px; font-weight: 750; }
+      .node { fill: #ffffff; stroke-width: 3; }
+      .node-text { font-size: 26px; font-weight: 750; }
+      .property { font-size: 19px; font-weight: 650; }
+      .step { fill: #ffffff; stroke: #94a3b8; stroke-width: 2; }
+      .step-text { font-size: 18px; }
+      .center { fill: #f8fafc; stroke: #475569; stroke-width: 3; }
+      .center-text { font-size: 28px; font-weight: 750; }
+      .flow { fill: none; stroke: #475569; stroke-width: 3; marker-end: url(#arrow); }
+      .branch { fill: none; stroke: #94a3b8; stroke-width: 2.5; marker-end: url(#gray-arrow); }
+      .outer-flow { fill: none; stroke-width: 3; }
+      .outer-label { font-size: 18px; font-weight: 650; }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8.5" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+    <marker id="gray-arrow" markerWidth="10" markerHeight="10" refX="8.5" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+    </marker>
+    <marker id="blue-arrow" markerWidth="10" markerHeight="10" refX="8.5" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/>
+    </marker>
+    <marker id="red-arrow" markerWidth="10" markerHeight="10" refX="8.5" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="520" fill="#ffffff"/>
+  <rect x="24" y="20" width="1152" height="480" rx="20" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text class="main title" x="600" y="58" text-anchor="middle">氧化还原反应关系网络</text>
+
+  <!-- Four central roles -->
+  <ellipse class="node" cx="330" cy="125" rx="100" ry="48" stroke="#2563eb"/>
+  <text class="main node-text" x="330" y="133" text-anchor="middle">氧化剂</text>
+  <text class="main property" x="330" y="190" text-anchor="middle" fill="#2563eb">具有氧化性</text>
+
+  <ellipse class="node" cx="870" cy="125" rx="100" ry="48" stroke="#dc2626"/>
+  <text class="main node-text" x="870" y="133" text-anchor="middle">还原剂</text>
+  <text class="main property" x="870" y="190" text-anchor="middle" fill="#dc2626">具有还原性</text>
+
+  <ellipse class="node" cx="330" cy="405" rx="112" ry="48" stroke="#16a34a"/>
+  <text class="main node-text" x="330" y="413" text-anchor="middle">还原产物</text>
+  <text class="main property" x="330" y="474" text-anchor="middle" fill="#15803d">具有还原性</text>
+
+  <ellipse class="node" cx="870" cy="405" rx="112" ry="48" stroke="#9333ea"/>
+  <text class="main node-text" x="870" y="413" text-anchor="middle">氧化产物</text>
+  <text class="main property" x="870" y="474" text-anchor="middle" fill="#7e22ce">具有氧化性</text>
+
+  <!-- Center reaction -->
+  <rect class="center" x="485" y="244" width="230" height="76" rx="16"/>
+  <text class="main center-text" x="600" y="291" text-anchor="middle">氧化还原反应</text>
+  <path class="branch" d="M405 150 C466 174, 503 205, 533 241"/>
+  <path class="branch" d="M795 150 C734 174, 697 205, 667 241"/>
+  <path class="branch" d="M533 323 C498 349, 452 373, 439 381"/>
+  <path class="branch" d="M667 323 C702 349, 748 373, 761 381"/>
+
+  <!-- Straight central transformations -->
+  <path class="flow" d="M330 198 L330 350"/>
+  <rect x="342" y="260" width="88" height="34" rx="8" fill="#f8fafc"/>
+  <text class="main property" x="386" y="283" text-anchor="middle">被还原</text>
+
+  <path class="flow" d="M870 198 L870 350"/>
+  <rect x="770" y="260" width="88" height="34" rx="8" fill="#f8fafc"/>
+  <text class="main property" x="814" y="283" text-anchor="middle">被氧化</text>
+
+  <!-- Outer folded annotations -->
+  <path class="outer-flow" d="M228 125 L72 125 L72 405 L210 405" stroke="#2563eb" marker-end="url(#blue-arrow)"/>
+  <rect x="86" y="220" width="148" height="116" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.8"/>
+  <text class="main outer-label" x="160" y="250" text-anchor="middle" fill="#1d4ed8">得电子</text>
+  <text class="main outer-label" x="160" y="280" text-anchor="middle" fill="#1d4ed8">化合价降低</text>
+  <text class="main outer-label" x="160" y="310" text-anchor="middle" fill="#1d4ed8">发生还原反应</text>
+
+  <path class="outer-flow" d="M972 125 L1128 125 L1128 405 L990 405" stroke="#dc2626" marker-end="url(#red-arrow)"/>
+  <rect x="966" y="220" width="148" height="116" rx="12" fill="#fff1f2" stroke="#fda4af" stroke-width="1.8"/>
+  <text class="main outer-label" x="1040" y="250" text-anchor="middle" fill="#b91c1c">失电子</text>
+  <text class="main outer-label" x="1040" y="280" text-anchor="middle" fill="#b91c1c">化合价升高</text>
+  <text class="main outer-label" x="1040" y="310" text-anchor="middle" fill="#b91c1c">发生氧化反应</text>
+</svg>

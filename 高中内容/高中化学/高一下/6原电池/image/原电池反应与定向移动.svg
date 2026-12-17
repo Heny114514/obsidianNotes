@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460" role="img" aria-labelledby="title desc">
+  <title id="title">原电池中反应物、电极、电子和离子的定向移动</title>
+  <desc id="desc">负极反应物失电子，经负极材料和外电路传递至正极材料，再被正极反应物获得；内电路中阴离子移向负极，阳离子移向正极。</desc>
+  <defs>
+    <marker id="arrow-blue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#2563a8"/>
+    </marker>
+    <marker id="arrow-orange" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#c66a17"/>
+    </marker>
+    <style>
+      .box { fill:#ffffff; stroke:#334155; stroke-width:2.5; rx:12; }
+      .reaction { fill:#eef6ff; stroke:#2563a8; }
+      .electrode { fill:#fff8e8; stroke:#c66a17; }
+      .main { fill:#1f2937; font: 700 26px 'PingFang SC','Microsoft YaHei',sans-serif; text-anchor:middle; }
+      .sub { fill:#475569; font: 20px 'PingFang SC','Microsoft YaHei',sans-serif; text-anchor:middle; }
+      .label { fill:#1e3a5f; font: 20px 'PingFang SC','Microsoft YaHei',sans-serif; text-anchor:middle; }
+      .ion { fill:#7c3d0d; font: 19px 'PingFang SC','Microsoft YaHei',sans-serif; text-anchor:middle; }
+      .small { fill:#64748b; font: 18px 'PingFang SC','Microsoft YaHei',sans-serif; text-anchor:middle; }
+    </style>
+  </defs>
+
+  <rect x="40" y="20" width="920" height="420" rx="18" fill="#fbfdff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="500" y="55" class="small">原电池中反应、电子和离子的定向移动</text>
+
+  <rect x="100" y="90" width="220" height="92" class="box reaction"/>
+  <text x="210" y="128" class="main">负极反应物</text>
+  <text x="210" y="158" class="sub">还原剂</text>
+
+  <rect x="680" y="90" width="220" height="92" class="box reaction"/>
+  <text x="790" y="128" class="main">正极反应物</text>
+  <text x="790" y="158" class="sub">氧化剂</text>
+
+  <rect x="100" y="290" width="220" height="72" class="box electrode"/>
+  <text x="210" y="335" class="main">负极材料</text>
+
+  <rect x="680" y="290" width="220" height="72" class="box electrode"/>
+  <text x="790" y="335" class="main">正极材料</text>
+
+  <path d="M210 185 L210 284" fill="none" stroke="#2563a8" stroke-width="3" marker-end="url(#arrow-blue)"/>
+  <text x="125" y="224" class="label">失 e⁻</text>
+  <text x="125" y="250" class="label">氧化反应</text>
+
+  <path d="M320 326 L674 326" fill="none" stroke="#2563a8" stroke-width="4" marker-end="url(#arrow-blue)"/>
+  <text x="497" y="312" class="label">e⁻ 经外电路</text>
+
+  <path d="M790 284 L790 185" fill="none" stroke="#2563a8" stroke-width="3" marker-end="url(#arrow-blue)"/>
+  <text x="875" y="224" class="label">得 e⁻</text>
+  <text x="875" y="250" class="label">还原反应</text>
+
+  <path d="M475 232 L326 232" fill="none" stroke="#c66a17" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#arrow-orange)"/>
+  <text x="399" y="214" class="ion">阴离子 → 负极</text>
+
+  <path d="M525 232 L674 232" fill="none" stroke="#c66a17" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#arrow-orange)"/>
+  <text x="601" y="214" class="ion">阳离子 → 正极</text>
+
+  <text x="500" y="264" class="small">内电路（电解质溶液或盐桥）</text>
+</svg>

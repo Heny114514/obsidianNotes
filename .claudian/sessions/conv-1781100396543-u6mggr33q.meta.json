@@ -4,11 +4,16 @@
   "title": "Explain emit, Probe, evalPred in Next model",
   "titleGenerationStatus": "success",
   "createdAt": 1781100396546,
-  "updatedAt": 1781101938335,
-  "lastResponseAt": 1781100673842,
+  "lastActivityAt": 1781100673842,
   "sessionId": "ef999611-f449-4c44-afbd-23bc845b9402",
   "providerState": {
     "providerSessionId": "ef999611-f449-4c44-afbd-23bc845b9402"
+  },
+  "modelRecoverySource": {
+    "sessionId": "ef999611-f449-4c44-afbd-23bc845b9402",
+    "providerState": {
+      "providerSessionId": "ef999611-f449-4c44-afbd-23bc845b9402"
+    }
   },
   "usage": {
     "model": "haiku",

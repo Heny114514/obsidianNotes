@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+  <title id="title">氯化钠与氯化氢形成过程中的电子转移示意图</title>
+  <desc id="desc">左图表示钠原子把电子转移给氯原子形成氯化钠；右图表示氢原子和氯原子形成氯化氢时共用电子对偏向氯原子。</desc>
+  <defs>
+    <style>
+      .main { font-family: "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #182230; }
+      .title { font-size: 25px; font-weight: 700; }
+      .chem { font-family: "Times New Roman", "STIX Two Text", serif; font-size: 37px; }
+      .label { font-size: 19px; }
+      .small { font-size: 17px; }
+      .panel { fill: #f8fafc; stroke: #94a3b8; stroke-width: 2; }
+      .product { fill: #ffffff; stroke: #64748b; stroke-width: 2; }
+      .arrow { fill: none; stroke: #334155; stroke-width: 2.6; marker-end: url(#arrow); }
+      .electron-arrow { fill: none; stroke: #2563eb; stroke-width: 3; marker-end: url(#blue-arrow); }
+      .electron { fill: #dc2626; }
+      .lone { fill: #334155; }
+      .shell { fill: none; stroke: #94a3b8; stroke-width: 1.4; }
+      .nucleus { fill: #fee2e2; stroke: #dc2626; stroke-width: 1.4; }
+      .nucleus-text { font-family: "Noto Sans CJK SC", "PingFang SC", sans-serif; font-size: 8px; font-weight: 700; fill: #991b1b; }
+      .config { font-family: "Noto Sans CJK SC", "PingFang SC", sans-serif; font-size: 15px; fill: #475569; }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+    <marker id="blue-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="650" fill="#ffffff"/>
+  <rect class="panel" x="28" y="24" width="555" height="525" rx="18"/>
+  <rect class="panel" x="617" y="24" width="555" height="525" rx="18"/>
+
+  <text class="main title" x="305" y="62" text-anchor="middle">NaCl：电子的转移</text>
+  <text class="main title" x="895" y="62" text-anchor="middle">HCl：共用电子对的偏移</text>
+  <text class="main small" x="305" y="92" text-anchor="middle">反应前各元素的核外电子排布</text>
+  <text class="main small" x="895" y="92" text-anchor="middle">反应前各元素的核外电子排布</text>
+
+  <!-- Bohr model: Na, 2-8-1 -->
+  <g aria-label="钠原子核外电子排布二八一">
+    <circle class="shell" cx="126" cy="155" r="16"/>
+    <circle class="shell" cx="126" cy="155" r="32"/>
+    <circle class="shell" cx="126" cy="155" r="48"/>
+    <circle class="nucleus" cx="126" cy="155" r="10"/>
+    <text class="nucleus-text" x="126" y="158" text-anchor="middle">+11</text>
+    <circle class="lone" cx="126" cy="139" r="3.2"/>
+    <circle class="lone" cx="126" cy="171" r="3.2"/>
+    <circle class="lone" cx="158" cy="155" r="3.2"/>
+    <circle class="lone" cx="149" cy="132" r="3.2"/>
+    <circle class="lone" cx="126" cy="123" r="3.2"/>
+    <circle class="lone" cx="103" cy="132" r="3.2"/>
+    <circle class="lone" cx="94" cy="155" r="3.2"/>
+    <circle class="lone" cx="103" cy="178" r="3.2"/>
+    <circle class="lone" cx="126" cy="187" r="3.2"/>
+    <circle class="lone" cx="149" cy="178" r="3.2"/>
+    <circle class="electron" cx="174" cy="155" r="3.8"/>
+    <text class="config" x="126" y="220" text-anchor="middle">Na：2，8，1</text>
+  </g>
+
+  <!-- Bohr model: Cl, 2-8-7 -->
+  <g aria-label="氯原子核外电子排布二八七">
+    <circle class="shell" cx="397" cy="155" r="16"/>
+    <circle class="shell" cx="397" cy="155" r="32"/>
+    <circle class="shell" cx="397" cy="155" r="48"/>
+    <circle class="nucleus" cx="397" cy="155" r="10"/>
+    <text class="nucleus-text" x="397" y="158" text-anchor="middle">+17</text>
+    <circle class="lone" cx="397" cy="139" r="3.2"/>
+    <circle class="lone" cx="397" cy="171" r="3.2"/>
+    <circle class="lone" cx="429" cy="155" r="3.2"/>
+    <circle class="lone" cx="420" cy="132" r="3.2"/>
+    <circle class="lone" cx="397" cy="123" r="3.2"/>
+    <circle class="lone" cx="374" cy="132" r="3.2"/>
+    <circle class="lone" cx="365" cy="155" r="3.2"/>
+    <circle class="lone" cx="374" cy="178" r="3.2"/>
+    <circle class="lone" cx="397" cy="187" r="3.2"/>
+    <circle class="lone" cx="420" cy="178" r="3.2"/>
+    <circle class="lone" cx="445" cy="155" r="3.2"/>
+    <circle class="lone" cx="431" cy="121" r="3.2"/>
+    <circle class="lone" cx="397" cy="107" r="3.2"/>
+    <circle class="lone" cx="363" cy="121" r="3.2"/>
+    <circle class="lone" cx="363" cy="189" r="3.2"/>
+    <circle class="lone" cx="397" cy="203" r="3.2"/>
+    <circle class="lone" cx="431" cy="189" r="3.2"/>
+    <text class="config" x="397" y="220" text-anchor="middle">Cl：2，8，7</text>
+  </g>
+
+  <!-- Bohr model: H, 1 -->
+  <g aria-label="氢原子核外电子排布一">
+    <circle class="shell" cx="723" cy="155" r="30"/>
+    <circle class="nucleus" cx="723" cy="155" r="10"/>
+    <text class="nucleus-text" x="723" y="158" text-anchor="middle">+1</text>
+    <circle class="electron" cx="753" cy="155" r="3.8"/>
+    <text class="config" x="723" y="220" text-anchor="middle">H：1</text>
+  </g>
+
+  <!-- Bohr model: Cl, 2-8-7 -->
+  <g aria-label="氯原子核外电子排布二八七">
+    <circle class="shell" cx="1004" cy="155" r="16"/>
+    <circle class="shell" cx="1004" cy="155" r="32"/>
+    <circle class="shell" cx="1004" cy="155" r="48"/>
+    <circle class="nucleus" cx="1004" cy="155" r="10"/>
+    <text class="nucleus-text" x="1004" y="158" text-anchor="middle">+17</text>
+    <circle class="lone" cx="1004" cy="139" r="3.2"/>
+    <circle class="lone" cx="1004" cy="171" r="3.2"/>
+    <circle class="lone" cx="1036" cy="155" r="3.2"/>
+    <circle class="lone" cx="1027" cy="132" r="3.2"/>
+    <circle class="lone" cx="1004" cy="123" r="3.2"/>
+    <circle class="lone" cx="981" cy="132" r="3.2"/>
+    <circle class="lone" cx="972" cy="155" r="3.2"/>
+    <circle class="lone" cx="981" cy="178" r="3.2"/>
+    <circle class="lone" cx="1004" cy="187" r="3.2"/>
+    <circle class="lone" cx="1027" cy="178" r="3.2"/>
+    <circle class="lone" cx="1052" cy="155" r="3.2"/>
+    <circle class="lone" cx="1038" cy="121" r="3.2"/>
+    <circle class="lone" cx="1004" cy="107" r="3.2"/>
+    <circle class="lone" cx="970" cy="121" r="3.2"/>
+    <circle class="lone" cx="970" cy="189" r="3.2"/>
+    <circle class="lone" cx="1004" cy="203" r="3.2"/>
+    <circle class="lone" cx="1038" cy="189" r="3.2"/>
+    <text class="config" x="1004" y="220" text-anchor="middle">Cl：2，8，7</text>
+  </g>
+
+  <g transform="translate(0 125)">
+  <!-- NaCl: atoms -->
+  <text class="main chem" x="126" y="157" text-anchor="middle">Na</text>
+  <circle class="electron" cx="164" cy="142" r="5.2"/>
+  <text class="main chem" x="259" y="157" text-anchor="middle">+</text>
+  <text class="main chem" x="397" y="157" text-anchor="middle">Cl</text>
+  <circle class="lone" cx="387" cy="112" r="4.7"/>
+  <circle class="lone" cx="407" cy="112" r="4.7"/>
+  <circle class="lone" cx="438" cy="137" r="4.7"/>
+  <circle class="lone" cx="438" cy="157" r="4.7"/>
+  <circle class="lone" cx="387" cy="188" r="4.7"/>
+  <circle class="lone" cx="407" cy="188" r="4.7"/>
+  <circle class="lone" cx="356" cy="157" r="4.7"/>
+  <path class="electron-arrow" d="M171 137 C225 93, 302 93, 350 132"/>
+  <text class="main label" x="263" y="97" text-anchor="middle" fill="#2563eb">转移 1e⁻</text>
+
+  <path class="arrow" d="M128 200 L128 252"/>
+  <path class="arrow" d="M397 200 L397 252"/>
+
+  <!-- NaCl: ions -->
+  <text class="main chem" x="128" y="305" text-anchor="middle">Na<tspan baseline-shift="super" font-size="23">+</tspan></text>
+  <text class="main chem" x="258" y="305" text-anchor="middle">+</text>
+  <rect class="product" x="338" y="252" width="118" height="82" rx="10"/>
+  <text class="main chem" x="397" y="306" text-anchor="middle">Cl</text>
+  <text class="main chem" x="463" y="270" text-anchor="middle">−</text>
+  <circle class="lone" cx="387" cy="266" r="4.7"/>
+  <circle class="lone" cx="407" cy="266" r="4.7"/>
+  <circle class="lone" cx="441" cy="284" r="4.7"/>
+  <circle class="lone" cx="441" cy="304" r="4.7"/>
+  <circle class="lone" cx="387" cy="320" r="4.7"/>
+  <circle class="lone" cx="407" cy="320" r="4.7"/>
+  <circle class="lone" cx="353" cy="284" r="4.7"/>
+  <circle class="electron" cx="353" cy="304" r="5.2"/>
+  <path class="arrow" d="M293 350 L293 378"/>
+  <rect class="product" x="163" y="378" width="260" height="37" rx="8"/>
+  <text class="main label" x="293" y="403" text-anchor="middle">NaCl（离子化合物）</text>
+
+  <!-- HCl: atoms -->
+  <text class="main chem" x="723" y="157" text-anchor="middle">H</text>
+  <circle class="electron" cx="754" cy="143" r="5.2"/>
+  <text class="main chem" x="842" y="157" text-anchor="middle">+</text>
+  <text class="main chem" x="1004" y="157" text-anchor="middle">Cl</text>
+  <circle class="lone" cx="994" cy="112" r="4.7"/>
+  <circle class="lone" cx="1014" cy="112" r="4.7"/>
+  <circle class="lone" cx="1045" cy="137" r="4.7"/>
+  <circle class="lone" cx="1045" cy="157" r="4.7"/>
+  <circle class="lone" cx="994" cy="188" r="4.7"/>
+  <circle class="lone" cx="1014" cy="188" r="4.7"/>
+  <circle class="lone" cx="963" cy="157" r="4.7"/>
+
+  <path class="arrow" d="M735 200 C756 229, 801 241, 852 258"/>
+  <path class="arrow" d="M1004 200 C982 229, 947 241, 913 258"/>
+
+  <!-- HCl: molecule -->
+  <rect class="product" x="754" y="252" width="290" height="82" rx="10"/>
+  <text class="main chem" x="822" y="305" text-anchor="middle">H</text>
+  <circle class="electron" cx="882" cy="287" r="5.2"/>
+  <circle class="lone" cx="895" cy="287" r="4.7"/>
+  <text class="main chem" x="965" y="305" text-anchor="middle">Cl</text>
+  <circle class="lone" cx="955" cy="266" r="4.7"/>
+  <circle class="lone" cx="975" cy="266" r="4.7"/>
+  <circle class="lone" cx="1007" cy="284" r="4.7"/>
+  <circle class="lone" cx="1007" cy="304" r="4.7"/>
+  <circle class="lone" cx="955" cy="320" r="4.7"/>
+  <circle class="lone" cx="975" cy="320" r="4.7"/>
+  <path class="electron-arrow" d="M868 310 C899 332, 927 330, 947 308"/>
+  <text class="main small" x="901" y="354" text-anchor="middle" fill="#2563eb">共用电子对偏向 Cl</text>
+  <path class="arrow" d="M899 362 L899 378"/>
+  <rect class="product" x="768" y="378" width="262" height="37" rx="8"/>
+  <text class="main label" x="899" y="403" text-anchor="middle">HCl（共价化合物）</text>
+  </g>
+
+  <!-- Summary -->
+  <rect x="155" y="579" width="890" height="46" rx="12" fill="#eff6ff" stroke="#60a5fa" stroke-width="2"/>
+  <text class="main label" x="600" y="609" text-anchor="middle">
+    电子的转移和共用电子对的偏移，统称为“电子转移”
+  </text>
+</svg>

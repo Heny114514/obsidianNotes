@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="155" viewBox="0 0 200 155" role="img" aria-labelledby="title desc">
+  <title id="title">钙元素信息卡</title>
+  <desc id="desc">钙，原子序数二十，相对原子质量四十点零八，价电子排布四s二。</desc>
+  <rect width="200" height="155" fill="white"/>
+  <g fill="none" stroke="#111" stroke-width="1.6" stroke-linejoin="round">
+    <path d="M14 42 H132 V129 H14 Z"/>
+    <path d="M14 42 L42 14 H160 V101 L132 129"/>
+    <path d="M132 42 L160 14"/>
+    <path d="M132 42 L160 14 V101 L132 129"/>
+  </g>
+  <g font-family="'Times New Roman', 'Noto Serif SC', serif" fill="#111">
+    <text x="34" y="70" font-size="22">20</text>
+    <text x="82" y="71" font-size="26" text-anchor="middle">Ca</text>
+    <text x="82" y="96" font-size="18" text-anchor="middle">钙</text>
+    <text x="82" y="119" font-size="19" text-anchor="middle">40.08</text>
+    <text x="112" y="120" font-size="17">4s<tspan dy="5" font-size="12">2</tspan></text>
+  </g>
+</svg>

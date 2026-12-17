@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" role="img" aria-labelledby="title desc">
+  <title id="title">次氯酸钠漂白性对比实验</title>
+  <desc id="desc">左侧烧杯装次氯酸钠溶液，液面覆盖油膜以隔绝空气中的二氧化碳；右侧烧杯装次氯酸钠溶液并通入二氧化碳。两烧杯中均放入相同的有色布条。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6.5" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L7,3.5 L0,7 Z" fill="#3e3940"/>
+    </marker>
+    <pattern id="cloth" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#a95075"/>
+      <rect width="4" height="10" fill="#d892ad"/>
+    </pattern>
+  </defs>
+  <style>
+    .glass { fill: none; stroke: #3e3940; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+    .liquid { fill: #ddecf5; stroke: #6f93a7; stroke-width: 2; }
+    .oil { fill: #f4d77a; stroke: #a47f2d; stroke-width: 1.8; }
+    .tube { fill: none; stroke: #3e3940; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+    .label { font: 700 26px "Noto Sans SC", "PingFang SC", sans-serif; fill: #322d35; text-anchor: middle; }
+    .small { font: 21px "Noto Sans SC", "PingFang SC", sans-serif; fill: #4b434d; text-anchor: middle; }
+    .accent { font: 700 22px "Noto Sans SC", "PingFang SC", sans-serif; fill: #a23d62; text-anchor: middle; }
+    .formula { font: 25px "Times New Roman", "Noto Serif SC", serif; fill: #322d35; text-anchor: middle; }
+  </style>
+
+  <rect width="1000" height="500" rx="18" fill="#fff"/>
+  <text class="label" x="500" y="42">探究 NaClO 溶液的漂白性</text>
+
+  <!-- 左侧：油膜隔绝空气 -->
+  <text class="label" x="265" y="92">① 覆油膜，隔绝空气</text>
+  <path class="glass" d="M145 135 L145 360 Q145 382 167 382 H363 Q385 382 385 360 L385 135"/>
+  <path class="glass" d="M140 135 H390"/>
+  <path class="liquid" d="M151 234 H379 V360 Q379 376 363 376 H167 Q151 376 151 360 Z"/>
+  <rect class="oil" x="151" y="224" width="228" height="12" rx="5"/>
+  <path d="M232 173 L298 173 L307 318 L223 318 Z" fill="url(#cloth)" stroke="#543746" stroke-width="2.5"/>
+  <path class="tube" d="M265 123 V159"/>
+  <path d="M265 163 l-8 14 h16 Z" fill="#3e3940"/>
+  <text class="accent" x="88" y="230">油膜</text>
+  <path d="M126 230 H151" fill="none" stroke="#a47f2d" stroke-width="1.8"/>
+  <text class="formula" x="265" y="414">NaClO(aq)</text>
+  <text class="small" x="265" y="447">相同有色布条，褪色较慢</text>
+
+  <!-- 右侧：通入二氧化碳 -->
+  <text class="label" x="735" y="92">② 通入 CO₂</text>
+  <path class="glass" d="M615 135 L615 360 Q615 382 637 382 H833 Q855 382 855 360 L855 135"/>
+  <path class="glass" d="M610 135 H860"/>
+  <path class="liquid" d="M621 234 H849 V360 Q849 376 833 376 H637 Q621 376 621 360 Z"/>
+  <path d="M702 173 L768 173 L777 318 L693 318 Z" fill="url(#cloth)" stroke="#543746" stroke-width="2.5"/>
+  <path class="tube" d="M735 110 V154 H650 V320"/>
+  <path d="M650 320 q7 -10 14 0 q7 -10 14 0" fill="none" stroke="#3e3940" stroke-width="2.5"/>
+  <circle cx="657" cy="300" r="5" fill="none" stroke="#6f93a7" stroke-width="2"/>
+  <circle cx="671" cy="282" r="7" fill="none" stroke="#6f93a7" stroke-width="2"/>
+  <circle cx="656" cy="263" r="4" fill="none" stroke="#6f93a7" stroke-width="2"/>
+  <text class="formula" x="735" y="414">NaClO(aq)</text>
+  <text class="small" x="735" y="447">相同有色布条，褪色较快</text>
+
+  <path d="M500 155 V336" fill="none" stroke="#8d7e89" stroke-width="2" stroke-dasharray="7 7"/>
+  <text class="small" x="500" y="190">其他条件相同</text>
+  <text class="small" x="500" y="218">比较褪色快慢</text>
+</svg>

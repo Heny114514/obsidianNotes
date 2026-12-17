@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" role="img" aria-labelledby="title desc">
+  <title id="title">氢氧化铁胶粒结构示意图</title>
+  <desc id="desc">内圆为氢氧化铁胶体粒子，外圆与内圆之间标出铁离子和氯离子。</desc>
+  <rect width="720" height="480" fill="#fffdf8"/>
+  <text x="360" y="52" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="28" font-weight="700" fill="#27364a">氢氧化铁胶粒结构示意图</text>
+
+  <circle cx="350" cy="270" r="172" fill="#eff6ff" stroke="#1e3a5f" stroke-width="4"/>
+  <circle cx="350" cy="270" r="96" fill="#fff8df" stroke="#a16207" stroke-width="4"/>
+
+  <text x="350" y="250" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="700" fill="#7c2d12">Fe(OH)₃</text>
+  <text x="350" y="285" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="700" fill="#7c2d12">Fe(OH)₃</text>
+  <text x="350" y="320" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="700" fill="#7c2d12">Fe(OH)₃</text>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="25" font-weight="700">
+    <text x="294" y="148" fill="#9f1239">Fe³⁺</text>
+    <text x="415" y="170" fill="#1d4ed8">Cl⁻</text>
+    <text x="455" y="268" fill="#9f1239">Fe³⁺</text>
+    <text x="435" y="335" fill="#1d4ed8">Cl⁻</text>
+    <text x="270" y="395" fill="#9f1239">Fe³⁺</text>
+    <text x="205" y="300" fill="#1d4ed8">Cl⁻</text>
+  </g>
+</svg>

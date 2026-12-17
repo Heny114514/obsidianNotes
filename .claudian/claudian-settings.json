@@ -1,20 +1,18 @@
 {
   "userName": "",
-  "permissionMode": "yolo",
-  "model": "opus[1m]",
-  "thinkingBudget": "off",
-  "effortLevel": "high",
+  "permissionMode": "auto-review",
+  "model": "openai-codex/gpt-5.6-sol",
+  "effortLevel": "medium",
   "serviceTier": "default",
   "enableAutoTitleGeneration": true,
+  "titleGenerationLocale": "",
   "titleGenerationModel": "",
   "excludedTags": [],
   "mediaFolder": "",
   "systemPrompt": "",
-  "persistentExternalContextPaths": [],
   "sharedEnvironmentVariables": "",
   "envSnippets": [],
   "customContextLimits": {},
-  "customModelAliases": {},
   "keyboardNavigation": {
     "scrollUpKey": "w",
     "scrollDownKey": "s",
@@ -24,34 +22,111 @@
   "locale": "zh-CN",
   "providerConfigs": {
     "claude": {
+      "enabled": true,
       "safeMode": "acceptEdits",
       "cliPath": "",
       "cliPathsByHost": {},
       "loadUserSettings": true,
       "enableChrome": false,
-      "enableBangBash": false,
-      "enableOpus1M": true,
-      "enableSonnet1M": true,
       "customModels": "",
-      "lastModel": "opus[1m]",
+      "lastModel": "opus",
+      "modelEnvironmentType": "",
+      "titleModelEnvironmentType": "",
       "environmentVariables": "",
-      "environmentHash": ""
+      "environmentHash": "",
+      "outputStyle": null,
+      "promptSuggestions": false,
+      "discoveredOutputStyles": [
+        "default",
+        "Proactive",
+        "Concise",
+        "Explanatory",
+        "Learning"
+      ],
+      "modelAliases": {},
+      "visibleModels": [
+        "haiku",
+        "sonnet",
+        "opus",
+        "fable",
+        "ccs-claude-apikey-fan--claude-opus-5-5[1M]",
+        "ccs-claude-deepseek--deepseek-v4-pro[1M]",
+        "ccs-claude-deepseek--deepseek-v4-flash",
+        "ccs-claude-deepseek--deepseek-flash[1M]",
+        "ccs-claude-apikey-fan--claude-sonnet-5-5[1M]"
+      ],
+      "selectedModels": [],
+      "installationMethodsByHost": {},
+      "wslDistroOverridesByHost": {},
+      "sessionEnvironmentHash": ""
     },
     "codex": {
       "enabled": true,
       "safeMode": "workspace-write",
       "cliPath": "",
       "cliPathsByHost": {
-        "device:32f676df-bd94-4173-9d6e-88b6631cf8e9": "/opt/homebrew/bin/codex"
+        "device-f0b955098b923f60af31d9b74ba7ae311cf2cd260e62c5b9f7a9d70603e5fffd": "/opt/homebrew/bin/codex"
       },
-      "customModels": "",
+      "modelAliases": {},
+      "visibleModels": [
+        "gpt-6.3-astra"
+      ],
+      "enableUltraEffort": false,
+      "responseStyle": "pragmatic",
+      "responseVerbosity": "default",
       "reasoningSummary": "detailed",
       "environmentVariables": "",
-      "environmentHash": "",
-      "installationMethodsByHost": {
-        "device:32f676df-bd94-4173-9d6e-88b6631cf8e9": "native-windows"
-      },
-      "wslDistroOverridesByHost": {}
+      "environmentHash": "runtime-input:v1:a6db216cf6ba049c2a9641e86b4021754d5a15050672719dbc2ba9a3be694880",
+      "sessionEnvironmentHash": "runtime-input:v1:cf4a613a63a895356fbc95544817979656506c93b9fb3fe1c76833522e1c19fc",
+      "installationMethodsByHost": {},
+      "wslDistroOverridesByHost": {},
+      "selectedModels": [
+        {
+          "model": "gpt-6.3-astra",
+          "displayName": "GPT-6.3 Astra",
+          "description": "Our most capable and intuitive model.",
+          "supportedReasoningEfforts": [
+            {
+              "value": "low",
+              "description": "Fast responses with lighter reasoning"
+            },
+            {
+              "value": "medium",
+              "description": "Balances speed and reasoning depth for everyday tasks"
+            },
+            {
+              "value": "high",
+              "description": "Greater reasoning depth for complex problems"
+            },
+            {
+              "value": "xhigh",
+              "description": "Extra high reasoning depth for complex problems"
+            },
+            {
+              "value": "max",
+              "description": "Maximum reasoning depth for the hardest problems"
+            },
+            {
+              "value": "ultra",
+              "description": "Maximum reasoning with automatic task delegation"
+            }
+          ],
+          "defaultReasoningEffort": "low",
+          "serviceTiers": [
+            {
+              "id": "priority",
+              "name": "Fast",
+              "description": "2x speed, increased usage"
+            }
+          ],
+          "defaultServiceTier": null,
+          "inputModalities": [
+            "text",
+            "image"
+          ],
+          "isDefault": true
+        }
+      ]
     },
     "opencode": {
       "cliPath": "",
@@ -61,45 +136,184 @@
       "environmentVariables": "OPENCODE_ENABLE_EXA=1",
       "modelAliases": {},
       "preferredThinkingByModel": {},
-      "selectedMode": "",
       "thinkingOptionsByModel": {},
-      "visibleModels": []
+      "visibleModels": [],
+      "selectedModels": [],
+      "installationMethodsByHost": {},
+      "wslDistroOverridesByHost": {}
     },
     "pi": {
+      "installationMethodsByHost": {},
+      "wslDistroOverridesByHost": {},
       "cliPath": "",
       "cliPathsByHost": {},
-      "discoveredModels": [],
       "enabled": false,
       "environmentHash": "",
       "environmentVariables": "",
       "modelAliases": {},
       "preferredThinkingByModel": {},
-      "toolMode": "all",
-      "visibleModels": []
+      "sessionEnvironmentHash": "",
+      "visibleModels": [],
+      "selectedModels": []
+    },
+    "grok": {
+      "installationMethodsByHost": {},
+      "wslDistroOverridesByHost": {},
+      "sessionEnvironmentHash": "",
+      "cliPath": "",
+      "cliPathsByHost": {},
+      "enabled": false,
+      "environmentHash": "",
+      "environmentVariables": "",
+      "modelAliases": {},
+      "preferredReasoningByModel": {},
+      "visibleModels": [],
+      "selectedModelsByHost": {}
+    },
+    "antigravity": {
+      "cliPath": "",
+      "cliPathsByHost": {},
+      "enabled": true,
+      "environmentHash": "runtime-input:v1:88354ccebe9712ded20f069f7c212ee457bae6921daac8524a5615b0e3d2bb86",
+      "environmentVariables": "",
+      "modelAliases": {},
+      "preferredReasoningByModel": {
+        "gemini-4-neon": "high"
+      },
+      "sessionStoreHash": "runtime-input:v1:ddb60e97ae94eaaae79ebe2be73ae110d45191a566940f9fa9244bf1df8fd6dd",
+      "visibleModels": [
+        "gemini-4-neon",
+        "claude-opus-5-5",
+        "claude-sonnet-5-5"
+      ],
+      "selectedModelsByHost": {
+        "device-f0b955098b923f60af31d9b74ba7ae311cf2cd260e62c5b9f7a9d70603e5fffd": {
+          "defaultModelId": "gemini-4-neon",
+          "models": [
+            {
+              "displayName": "Gemini 4 Neon",
+              "rawId": "gemini-4-neon",
+              "reasoningEfforts": [
+                {
+                  "label": "Low",
+                  "value": "low"
+                },
+                {
+                  "label": "Medium",
+                  "value": "medium"
+                },
+                {
+                  "label": "High",
+                  "value": "high"
+                },
+                {
+                  "label": "Extra",
+                  "value": "xhigh"
+                }
+              ]
+            },
+            {
+              "displayName": "Claude Opus 5.5",
+              "rawId": "claude-opus-5-5",
+              "reasoningEfforts": [
+                {
+                  "label": "Low",
+                  "value": "low"
+                },
+                {
+                  "label": "Medium",
+                  "value": "medium"
+                },
+                {
+                  "label": "High",
+                  "value": "high"
+                }
+              ]
+            },
+            {
+              "displayName": "Claude Sonnet 5.5",
+              "rawId": "claude-sonnet-5-5",
+              "reasoningEfforts": [
+                {
+                  "label": "Low",
+                  "value": "low"
+                },
+                {
+                  "label": "Medium",
+                  "value": "medium"
+                },
+                {
+                  "label": "High",
+                  "value": "high"
+                }
+              ]
+            }
+          ],
+          "refreshedAt": 1796737304643
+        }
+      }
+    },
+    "deepseek": {
+      "installationMethodsByHost": {},
+      "wslDistroOverridesByHost": {},
+      "enabled": false,
+      "codeMode": false,
+      "presetPlugins": "",
+      "cliPath": "",
+      "cliPathsByHost": {},
+      "environmentVariables": "",
+      "environmentHash": "",
+      "visibleModels": [],
+      "modelAliases": {},
+      "preferredReasoningByModel": {},
+      "selectedModels": []
     }
   },
-  "settingsProvider": "claude",
+  "settingsProvider": "codex",
+  "lastSelectedChatModel": {
+    "providerId": "codex",
+    "model": "openai-codex/gpt-6.3-astra"
+  },
+  "inlineEditModel": null,
   "savedProviderModel": {
-    "claude": "opus[1m]",
-    "codex": "gpt-5.5"
+    "claude": "opus",
+    "antigravity": "antigravity/gemini-4-neon"
   },
   "savedProviderEffort": {
-    "claude": "high",
-    "codex": "medium"
+    "claude": "max",
+    "antigravity": "high"
   },
-  "savedProviderServiceTier": {
-    "codex": "default"
-  },
-  "savedProviderThinkingBudget": {},
+  "savedProviderServiceTier": {},
   "savedProviderPermissionMode": {
-    "claude": "yolo",
-    "codex": "yolo"
+    "claude": "auto",
+    "codex": "auto-review",
+    "antigravity": "yolo"
   },
-  "lastCustomModel": "",
-  "maxTabs": 3,
-  "tabBarPosition": "input",
+  "pendingProviderSessionInvalidations": {},
   "enableAutoScroll": true,
+  "showMessageTimestamps": false,
   "deferMathRenderingDuringStreaming": true,
+  "pluginRenderedFenceLanguages": [],
+  "expandFileEditsByDefault": false,
   "chatViewPlacement": "right-sidebar",
-  "hiddenProviderCommands": {}
+  "enableZenMode": true,
+  "zenModePosition": null,
+  "enableDualPane": true,
+  "dualPaneSide": "right",
+  "restoreTabsOnStartup": true,
+  "skillsSynced": false,
+  "sessionManagerOrganization": "list",
+  "sessionManagerSort": "last-updated",
+  "sessionAutoArchiveAfter": "off",
+  "pinnedLinkedContentPaths": [],
+  "hiddenCommands": [],
+  "thinkingBudget": "off",
+  "customModelAliases": {},
+  "savedProviderThinkingBudget": {},
+  "lastCustomModel": "",
+  "collabEnabled": false,
+  "collabProjectsFolder": "workspace",
+  "collabGitPath": "",
+  "maxTabs": 3,
+  "tabBarPosition": "input"
 }

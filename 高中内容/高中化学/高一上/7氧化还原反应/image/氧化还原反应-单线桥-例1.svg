@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="175" viewBox="0 0 900 175" role="img" aria-labelledby="title desc">
+  <title id="title">氧化铜与一氧化碳反应的单线桥</title>
+  <desc id="desc">完整化学方程式上方用箭头表示两个电子由一氧化碳中的碳转移给氧化铜中的铜。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6.5" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L7,3.5 L0,7 Z" fill="#222"/>
+    </marker>
+  </defs>
+  <style>
+    .formula { font: 40px "Times New Roman", "Noto Serif SC", serif; fill: #111; }
+    .label { font: 24px "Times New Roman", serif; fill: #111; text-anchor: middle; }
+    .bridge { fill: none; stroke: #222; stroke-width: 2.8; marker-end: url(#arrow); }
+  </style>
+  <rect width="900" height="175" rx="14" fill="#faf7fb"/>
+
+  <path class="bridge" d="M293 80 C293 28 139 28 139 80"/>
+  <text class="label" x="216" y="25">2e⁻</text>
+
+  <text class="formula" x="110" y="128">CuO</text>
+  <text class="formula" x="220" y="128">+</text>
+  <text class="formula" x="278" y="128">CO</text>
+  <line x1="388" y1="116" x2="486" y2="116" stroke="#111" stroke-width="2.4" marker-end="url(#arrow)"/>
+  <text class="formula" x="428" y="97">Δ</text>
+  <text class="formula" x="540" y="128">Cu</text>
+  <text class="formula" x="630" y="128">+</text>
+  <text class="formula" x="688" y="128">CO<tspan baseline-shift="sub" font-size="26">2</tspan></text>
+</svg>

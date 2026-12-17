@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460" role="img" aria-labelledby="title desc">
+  <title id="title">氧化还原反应与四种基本反应类型的关系</title>
+  <desc id="desc">全部化学反应分为氧化还原反应和非氧化还原反应。置换反应完全位于氧化还原反应区域，复分解反应完全位于非氧化还原反应区域，化合反应和分解反应都跨越两个区域。</desc>
+  <defs>
+    <clipPath id="reaction-area">
+      <rect x="50" y="50" width="900" height="360" rx="22"/>
+    </clipPath>
+  </defs>
+  <style>
+    .title { font: 700 25px "Noto Sans SC", "PingFang SC", sans-serif; fill: #342635; }
+    .region { font: 700 24px "Noto Sans SC", "PingFang SC", sans-serif; fill: #4b3a4d; text-anchor: middle; }
+    .set-label { font: 700 25px "Noto Sans SC", "PingFang SC", sans-serif; fill: #272027; text-anchor: middle; dominant-baseline: middle; }
+    .hint { font: 18px "Noto Sans SC", "PingFang SC", sans-serif; fill: #665767; text-anchor: middle; }
+    .type-circle { fill: #fff; fill-opacity: .88; stroke: #9a5682; stroke-width: 3; }
+  </style>
+
+  <rect width="1000" height="460" rx="18" fill="#faf7fb"/>
+  <text class="title" x="50" y="34">全部化学反应</text>
+
+  <g clip-path="url(#reaction-area)">
+    <rect x="50" y="50" width="900" height="180" fill="#fbeaf3"/>
+    <rect x="50" y="230" width="900" height="180" fill="#edf5fc"/>
+    <line x1="50" y1="230" x2="950" y2="230" stroke="#75536c" stroke-width="3"/>
+  </g>
+  <rect x="50" y="50" width="900" height="360" rx="22" fill="none" stroke="#75536c" stroke-width="3"/>
+
+  <text class="region" x="820" y="115">氧化还原反应</text>
+  <text class="hint" x="820" y="146">存在电子转移</text>
+  <text class="region" x="820" y="320">非氧化还原反应</text>
+  <text class="hint" x="820" y="351">不存在电子转移</text>
+
+  <circle class="type-circle" cx="455" cy="130" r="62"/>
+  <text class="set-label" x="455" y="130">置换反应</text>
+
+  <circle class="type-circle" cx="455" cy="330" r="68"/>
+  <text class="set-label" x="455" y="330">复分解反应</text>
+
+  <circle class="type-circle" cx="255" cy="230" r="78"/>
+  <text class="set-label" x="255" y="230">化合反应</text>
+
+  <circle class="type-circle" cx="650" cy="230" r="78"/>
+  <text class="set-label" x="650" y="230">分解反应</text>
+</svg>

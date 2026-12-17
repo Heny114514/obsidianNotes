@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300" role="img" aria-labelledby="title desc">
+  <title id="title">氧化剂与还原剂的双折线箭头关系图</title>
+  <desc id="desc">氧化剂得到电子、化合价降低，生成还原产物；还原剂失去电子、化合价升高，生成氧化产物。</desc>
+  <defs>
+    <style>
+      .main { font-family: "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #172033; }
+      .box { fill: #ffffff; stroke: #64748b; stroke-width: 2.4; }
+      .term { font-size: 27px; font-weight: 700; }
+      .sign { font-size: 34px; font-weight: 500; }
+      .label { font-size: 21px; font-weight: 650; }
+      .gain { fill: none; stroke: #2563eb; stroke-width: 3.5; marker-end: url(#gain-arrow); }
+      .lose { fill: none; stroke: #dc2626; stroke-width: 3.5; marker-end: url(#lose-arrow); }
+    </style>
+    <marker id="gain-arrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L11,5.5 L0,11 z" fill="#2563eb"/>
+    </marker>
+    <marker id="lose-arrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L11,5.5 L0,11 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <rect width="1100" height="300" fill="#ffffff"/>
+
+  <rect class="box" x="55" y="116" width="170" height="62" rx="12"/>
+  <text class="main term" x="140" y="156" text-anchor="middle">氧化剂</text>
+  <text class="main sign" x="263" y="158" text-anchor="middle">+</text>
+
+  <rect class="box" x="300" y="116" width="170" height="62" rx="12"/>
+  <text class="main term" x="385" y="156" text-anchor="middle">还原剂</text>
+  <text class="main sign" x="525" y="158" text-anchor="middle">⟶</text>
+
+  <rect class="box" x="580" y="116" width="190" height="62" rx="12"/>
+  <text class="main term" x="675" y="156" text-anchor="middle">还原产物</text>
+  <text class="main sign" x="808" y="158" text-anchor="middle">+</text>
+
+  <rect class="box" x="845" y="116" width="190" height="62" rx="12"/>
+  <text class="main term" x="940" y="156" text-anchor="middle">氧化产物</text>
+
+  <path class="gain" d="M140 112 L140 66 Q140 48 158 48 L657 48 Q675 48 675 66 L675 108"/>
+  <text class="main label" x="407" y="35" text-anchor="middle" fill="#2563eb">
+    得 ne⁻，化合价降低（发生还原反应）
+  </text>
+
+  <path class="lose" d="M385 182 L385 230 Q385 248 403 248 L922 248 Q940 248 940 230 L940 186"/>
+  <text class="main label" x="663" y="280" text-anchor="middle" fill="#dc2626">
+    失 ne⁻，化合价升高（发生氧化反应）
+  </text>
+</svg>

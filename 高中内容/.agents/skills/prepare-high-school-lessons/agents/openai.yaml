@@ -1,0 +1,4 @@
+interface:
+  display_name: "高中各学科三件套备课"
+  short_description: "生成高中讲义、练习答案及化学方程式练习"
+  default_prompt: "使用 $prepare-high-school-lessons 为指定高中课题生成讲义、分层练习、对应答案或化学方程式练习。"

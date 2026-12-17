@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-labelledby="title desc">
+  <title id="title">氧化铜与一氧化碳反应的双线桥</title>
+  <desc id="desc">完整化学方程式上方和下方分别用箭头标注铜得到两个电子、碳失去两个电子。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6.5" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L7,3.5 L0,7 Z" fill="#222"/>
+    </marker>
+  </defs>
+  <style>
+    .formula { font: 40px "Times New Roman", "Noto Serif SC", serif; fill: #111; }
+    .state { font: 24px "Times New Roman", serif; fill: #111; text-anchor: middle; }
+    .label { font: 23px "Noto Serif SC", "Songti SC", serif; fill: #111; text-anchor: middle; }
+    .bridge { fill: none; stroke: #222; stroke-width: 2.8; marker-end: url(#arrow); }
+  </style>
+  <rect width="900" height="220" rx="14" fill="#faf7fb"/>
+
+  <path class="bridge" d="M139 76 C139 26 565 26 565 76"/>
+  <text class="label" x="352" y="23">得到 2e⁻</text>
+
+  <text class="formula" x="110" y="122">CuO</text>
+  <text class="state" x="139" y="88">+2</text>
+  <text class="formula" x="220" y="122">+</text>
+  <text class="formula" x="278" y="122">CO</text>
+  <text class="state" x="293" y="88">+2</text>
+  <line x1="388" y1="110" x2="486" y2="110" stroke="#111" stroke-width="2.4" marker-end="url(#arrow)"/>
+  <text class="formula" x="428" y="91">Δ</text>
+  <text class="formula" x="540" y="122">Cu</text>
+  <text class="state" x="565" y="88">0</text>
+  <text class="formula" x="630" y="122">+</text>
+  <text class="formula" x="688" y="122">CO<tspan baseline-shift="sub" font-size="26">2</tspan></text>
+  <text class="state" x="703" y="88">+4</text>
+
+  <path class="bridge" d="M293 136 C293 190 703 190 703 136"/>
+  <text class="label" x="498" y="211">失去 2e⁻</text>
+</svg>

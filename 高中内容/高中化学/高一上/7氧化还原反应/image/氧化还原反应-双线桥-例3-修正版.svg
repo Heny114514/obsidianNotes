@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="220" viewBox="0 0 1100 220" role="img" aria-labelledby="title desc">
+  <title id="title">氯酸钾与浓盐酸反应的双线桥</title>
+  <desc id="desc">完整化学方程式上方和下方分别用箭头标注正五价氯得到五个电子、负一价氯共失去五个电子。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6.5" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L7,3.5 L0,7 Z" fill="#222"/>
+    </marker>
+  </defs>
+  <style>
+    .formula { font: 34px "Times New Roman", "Noto Serif SC", serif; fill: #111; }
+    .state { font: 22px "Times New Roman", serif; fill: #111; text-anchor: middle; }
+    .label { font: 23px "Noto Serif SC", "Songti SC", serif; fill: #111; text-anchor: middle; }
+    .bridge { fill: none; stroke: #222; stroke-width: 2.8; marker-end: url(#arrow); }
+  </style>
+  <rect width="1100" height="220" fill="#fff"/>
+
+  <path class="bridge" d="M102 76 C102 26 540 26 540 76"/>
+  <text class="label" x="321" y="23">得到 5e⁻</text>
+
+  <text class="formula" x="62" y="122">KClO<tspan baseline-shift="sub" font-size="23">3</tspan></text>
+  <text class="state" x="102" y="88">+5</text>
+  <text class="formula" x="202" y="122">+</text>
+  <text class="formula" x="250" y="122">6HCl（浓）</text>
+  <text class="state" x="310" y="88">−1</text>
+  <text class="formula" x="445" y="122">=</text>
+  <text class="formula" x="505" y="122">3Cl<tspan baseline-shift="sub" font-size="23">2</tspan>↑</text>
+  <text class="state" x="540" y="88">0</text>
+  <text class="formula" x="649" y="122">+</text>
+  <text class="formula" x="697" y="122">KCl</text>
+  <text class="formula" x="773" y="122">+</text>
+  <text class="formula" x="821" y="122">3H<tspan baseline-shift="sub" font-size="23">2</tspan>O</text>
+
+  <path class="bridge" d="M310 136 C310 190 540 190 540 136"/>
+  <text class="label" x="425" y="211">共失去 5e⁻</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="600" viewBox="0 0 1400 600" role="img" aria-labelledby="title desc">
+  <title id="title">铁元素价态转化图</title>
+  <desc id="desc">忠实重绘手写图：Fe三价、二价与铁单质的三角形转化关系。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8" fill="none" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <style>
+      .species { font: 64px "Times New Roman", "STIX Two Text", serif; fill: #000000; }
+      .red { font: 52px "Kaiti SC", "STKaiti", "KaiTi", serif; fill: #e33a24; }
+      .red-small { font: 47px "Kaiti SC", "STKaiti", "KaiTi", serif; fill: #e33a24; }
+      .line { fill: none; stroke: #000000; stroke-width: 4; stroke-linecap: round; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="1400" height="600" fill="#ffffff"/>
+
+  <!-- Fe³⁺ 与 Fe²⁺：上方右向、下方左向的两条平行箭头 -->
+  <path class="line" d="M195 104 L1285 104"/>
+  <path class="line" d="M1275 157 L198 157"/>
+  <text x="184" y="77" class="red-small">弱还原剂 I⁻，Cu，Fe，S²⁻，SO₃²⁻，Zn(少)，Al(少)</text>
+  <text x="188" y="224" class="red-small">强氧化剂 Cl₂水，Br₂水，MnO₄⁻，O₂，O₃，H₂O₂</text>
+
+  <!-- 两条斜边均指向底部 Fe -->
+  <path class="line" d="M149 235 L643 510"/>
+  <path class="line" d="M1297 190 L775 510"/>
+  <text x="275" y="348" transform="rotate(29 275 348)" text-anchor="middle" class="red">强还原剂</text>
+  <text x="450" y="450" transform="rotate(29 450 450)" text-anchor="middle" class="red">Zn，Al</text>
+  <text x="1080" y="400" transform="rotate(-31 1080 400)" text-anchor="middle" class="red">强还原剂 Zn，Al</text>
+
+  <!-- 三个价态节点 -->
+  <text x="37" y="160" class="species">Fe³⁺</text>
+  <text x="1292" y="150" class="species">Fe²⁺</text>
+  <text x="691" y="563" class="species">Fe</text>
+</svg>
