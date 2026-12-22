@@ -20,5 +20,6 @@ jobs:
       - uses: actions/checkout@v6
         with:
           ref: main
+          fetch-depth: 0
       - name: Build and publish index
         run: bash .github/wiki/publish.sh

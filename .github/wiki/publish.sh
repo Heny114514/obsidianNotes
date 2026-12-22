@@ -17,13 +17,20 @@ ruby .github/wiki/build.rb "$out"
 cd "$out"
 export GIT_AUTHOR_NAME='github-actions[bot]' GIT_AUTHOR_EMAIL='41898282+github-actions[bot]@users.noreply.github.com'
 export GIT_COMMITTER_NAME="$GIT_AUTHOR_NAME" GIT_COMMITTER_EMAIL="$GIT_AUTHOR_EMAIL"
-git add tree.json search.json backlinks.json graph.json
+git add tree.json search.json backlinks.json graph.json recent.json
 if git diff --cached --quiet; then
   echo 'No indexed changes'
   exit 0
 fi
 git commit -m "Index $source_sha"
-printf '{"schema":1,"sourceSha":"%s","indexSha":"%s"}\n' "$source_sha" "$(git rev-parse HEAD)" > version.json
+ruby -rjson -rtime - "$source_sha" "$(git rev-parse HEAD)" <<'RUBY'
+previous = File.exist?('version.json') ? JSON.parse(File.read('version.json')) : {}
+count = JSON.parse(File.read('tree.json')).count { |entry| entry['type'] == 'note' }
+manifest = {schema: 1, sourceSha: ARGV[0], indexSha: ARGV[1],
+            revision: previous.fetch('revision', 0) + 1,
+            updatedAt: Time.now.utc.iso8601, noteCount: count}
+File.write('version.json', JSON.generate(manifest) + "\n")
+RUBY
 git add version.json
 git commit -m 'Publish Wiki manifest'
 git push origin HEAD:refs/heads/wiki-index

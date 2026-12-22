@@ -2,6 +2,7 @@
 require 'json'
 require 'yaml'
 require 'date'
+require 'time'
 require 'pathname'
 require 'open3'
 require 'fileutils'
@@ -81,7 +82,16 @@ bodies.each do |source, body|
     edges << {source: source, target: target}
   end
 end
-{'tree' => entries, 'search' => search, 'backlinks' => backlinks,
+# Only publish dates for paths that survived the same filters as tree.json.
+recent = bodies.keys.map do |path|
+  stamp, status = Open3.capture2('git', '--literal-pathspecs', 'log', '-1', '--format=%ct', 'HEAD', '--', path)
+  abort "Cannot read history for #{path}" unless status.success?
+  {path: path, updatedAt: Time.at(Integer(stamp)).utc.iso8601}
+end
+recent.sort_by! { |item| [item[:updatedAt], item[:path]] }
+recent = recent.reverse.take(50)
+
+{'recent' => recent, 'tree' => entries, 'search' => search, 'backlinks' => backlinks,
  'graph' => {nodes: bodies.keys, edges: edges}}.each do |name, data|
   File.write(File.join(output, name + '.json'), JSON.generate(data) + "\n")
 end
