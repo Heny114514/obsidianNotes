@@ -4,11 +4,11 @@
 
 ## 数据契约 v1
 
-入口为 [version.json](https://raw.githubusercontent.com/Heny114514/obsidianNotes/wiki-index/version.json)。只从浮动分支读取此文件，其余请求使用固定提交。
+入口为 [version.json](https://raw.githubusercontent.com/Heny114514/obsidianNotes/refs/heads/wiki-index/version.json)。只从浮动分支读取此文件，其余请求使用固定提交。
 
 ```ts
 const base = 'https://raw.githubusercontent.com/Heny114514/obsidianNotes'
-const response = await fetch(base + '/wiki-index/version.json', {cache: 'no-store'})
+const response = await fetch(base + '/refs/heads/wiki-index/version.json', {cache: 'no-store'})
 if (!response.ok) throw Error(String(response.status))
 const {schema, indexSha, sourceSha} = await response.json()
 if (schema !== 1 || ![indexSha, sourceSha].every(x => typeof x === 'string' && /^[0-9a-f]{40}$/.test(x))) throw Error('Unknown manifest')
