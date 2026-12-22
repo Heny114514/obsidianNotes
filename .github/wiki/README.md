@@ -4,7 +4,7 @@
 
 ## 数据契约 v1
 
-入口为 [version.json](https://raw.githubusercontent.com/Heny114514/obsidianNotes/refs/heads/wiki-index/version.json)。只从浮动分支读取此文件，其余请求使用固定提交。
+入口为 [version.json](https://raw.githubusercontent.com/Heny114514/obsidianNotes/refs/heads/wiki-index/version.json)。versions/0.json 至 versions/9.json 与此文件相同，前端用 UTC 分钟数对 10 取余来选择路径，降低 Raw 缓存延迟。只从浮动分支读取这些版本文件，其余请求使用固定提交。
 
 ```ts
 const base = 'https://raw.githubusercontent.com/Heny114514/obsidianNotes'
