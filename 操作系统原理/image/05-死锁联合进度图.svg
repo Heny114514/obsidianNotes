@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 690" width="920" height="690">
+<title>死锁联合进度图：两条安全轨迹与一条到达死锁点 N 的轨迹</title>
+<defs>
+<pattern id="h" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M0 4H9" stroke="#6296c9"/></pattern>
+<pattern id="d" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M0 9L9 0" stroke="#9773b7"/></pattern>
+</defs>
+<rect width="920" height="690" rx="16" fill="#fff"/>
+<g font-family="PingFang SC, Helvetica Neue, sans-serif" font-size="21" fill="#172e49" text-anchor="middle">
+<path d="M224 76V528M96 428H838" stroke="#aebdca" stroke-dasharray="4 4"/>
+<text x="224" y="556" fill="#172e49" font-size="21" font-weight="600">A₁</text>
+<text x="67" y="435" fill="#172e49" font-size="21" font-weight="600">A₂</text>
+<path d="M364 76V528M96 328H838" stroke="#aebdca" stroke-dasharray="4 4"/>
+<text x="364" y="556" fill="#172e49" font-size="21" font-weight="600">B₁</text>
+<text x="67" y="335" fill="#172e49" font-size="21" font-weight="600">B₂</text>
+<path d="M504 76V528M96 228H838" stroke="#aebdca" stroke-dasharray="4 4"/>
+<text x="504" y="556" fill="#172e49" font-size="21" font-weight="600">C₁</text>
+<text x="67" y="235" fill="#172e49" font-size="21" font-weight="600">C₂</text>
+<path d="M644 76V528M96 128H838" stroke="#aebdca" stroke-dasharray="4 4"/>
+<text x="644" y="556" fill="#172e49" font-size="21" font-weight="600">D₁</text>
+<text x="67" y="135" fill="#172e49" font-size="21" font-weight="600">D₂</text>
+<path d="M96 55V528H864" stroke="#172e49" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<path d="M89 55H103L96 40ZM864 521V535L879 528Z" fill="#172e49"/>
+<text x="78" y="30" fill="#172e49" font-size="21" font-weight="600">p₂ 进程</text>
+<text x="830" y="560" fill="#172e49" font-size="21" font-weight="600">p₁ 进程</text>
+<text x="74" y="552" fill="#172e49" font-size="21" font-weight="600">O</text>
+<rect x="224" y="328" width="140" height="100" fill="#ffedbc"/>
+<rect x="224" y="128" width="280" height="200" fill="#dfedfc"/>
+<rect x="364" y="228" width="280" height="200" fill="#f0e6f8"/>
+<rect x="364" y="228" width="140" height="100" fill="#d6d3ec"/>
+<rect x="224" y="128" width="280" height="200" fill="url(#h)"/>
+<path d="M224 128h280v200h-280Z" stroke="#5080ac" stroke-width="1.6" stroke-linejoin="round" fill="none"/>
+<rect x="364" y="228" width="280" height="200" fill="url(#d)"/>
+<path d="M364 228h280v200h-280Z" stroke="#8360a3" stroke-width="1.6" stroke-linejoin="round" fill="none"/>
+<path d="M96 528H121V387H166V78H790" stroke="#154c74" stroke-width="4" stroke-linejoin="round" fill="none"/>
+<path d="M96 528H150V458H790V78" stroke="#2364df" stroke-width="4" stroke-linejoin="round" fill="none"/>
+<path d="M96 528H184V485H275V380H364V328" stroke="#c53321" stroke-width="5" stroke-linejoin="round" fill="none"/>
+<path transform="translate(166 253) rotate(0)" d="M0 -9L7 7H-7Z" fill="#154c74"/>
+<path transform="translate(580 78) rotate(90)" d="M0 -9L7 7H-7Z" fill="#154c74"/>
+<path transform="translate(580 458) rotate(90)" d="M0 -9L7 7H-7Z" fill="#2364df"/>
+<path transform="translate(790 253) rotate(0)" d="M0 -9L7 7H-7Z" fill="#2364df"/>
+<path transform="translate(275 410) rotate(0)" d="M0 -9L7 7H-7Z" fill="#c53321"/>
+<path transform="translate(330 380) rotate(90)" d="M0 -9L7 7H-7Z" fill="#c53321"/>
+<circle cx="790" cy="78" r="6" fill="#154c74"/><circle cx="364" cy="328" r="9" fill="#ffdb4a" stroke="#b32313" stroke-width="3"/>
+<text x="789" y="58" fill="#172e49" font-size="21" font-weight="600">完成</text>
+<text x="294" y="359" fill="#905004" font-size="19" font-weight="600">不安全区</text>
+<rect x="306.0" y="165" width="114" height="32" fill="#fff"/>
+<text x="363" y="188" fill="#154c74" font-size="19" font-weight="600">r₁ 禁入区</text>
+<rect x="491.0" y="362" width="114" height="32" fill="#fff"/>
+<text x="548" y="385" fill="#69448b" font-size="19" font-weight="600">r₂ 禁入区</text>
+<rect x="384.0" y="258" width="100" height="32" fill="#fff"/>
+<text x="434" y="281" fill="#473666" font-size="19" font-weight="600">双重禁入</text>
+<rect x="371.5" y="310" width="101" height="32" fill="#fff"/>
+<text x="422" y="333" fill="#c53321" font-size="19" font-weight="600">N 死锁点</text>
+<path d="M56 594h36" stroke="#154c74" stroke-width="5" stroke-linejoin="round" fill="none"/>
+<text x="102" y="601" text-anchor="start" fill="#154c74" font-size="19">安全：p₂ 先释放</text>
+<path d="M350 594h36" stroke="#2364df" stroke-width="5" stroke-linejoin="round" fill="none"/>
+<text x="396" y="601" text-anchor="start" fill="#2364df" font-size="19">安全：p₁ 先释放</text>
+<path d="M640 594h36" stroke="#c53321" stroke-width="5" stroke-linejoin="round" fill="none"/>
+<text x="686" y="601" text-anchor="start" fill="#c53321" font-size="19">死锁：各持一种资源</text>
+<path d="M48 618H872" stroke="#d6e0ec" stroke-width="1" stroke-linejoin="round" fill="none"/>
+<text x="460" y="645" fill="#154c74" font-size="19" font-weight="600">p₁　 A₁ 申请 r₁　　B₁ 申请 r₂　　C₁ 释放 r₁　　D₁ 释放 r₂</text>
+<text x="460" y="674" fill="#154c74" font-size="19" font-weight="600">p₂　 A₂ 申请 r₂　　B₂ 申请 r₁　　C₂ 释放 r₂　　D₂ 释放 r₁</text>
+</g></svg>
