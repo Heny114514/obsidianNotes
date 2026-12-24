@@ -1,13 +1,31 @@
+# macOS 与 Windows 文件管理器元数据
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Obsidian 本地配置、回收站与临时笔记
 .obsidian/
+/.trash/
 /Temp.md
+
+# Claudian 本机设置与会话记录
+/.claudian/claudian-settings.json
+/.claudian/sessions/
+
+# 临时输出、Office 锁文件与 Python 缓存
+/.tmp/
+~$*
+__pycache__/
+*.pyc
+
+# 本地论文与课件（仅限指定目录，其他 PDF 和笔记附件仍可提交）
 /BFT拜占庭共识/论文/
-/逻辑与计算机系统设计/课件/
-/计算机系统基础/课件/
 /Cpp/Cpp课件/
 /信息论/课件/
-/逻辑与计算机系统设计/课件/
-/数据库系统/课件/
-/逻辑与计算机系统设计/课件/
 /并行数据结构与算法/课件/
-/计算机通信与网络/课件/
 /操作系统原理/课件/
+/数据库系统/课件/
+/计算机系统基础/课件/
+/计算机通信与网络/课件/
+/逻辑与计算机系统设计/课件/
